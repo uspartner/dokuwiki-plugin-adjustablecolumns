@@ -1,0 +1,7 @@
+base   adjustablecolumns
+author USPartner.ca
+email  support@uspartner.ca
+date   2026-12-24
+name   Adjustable Columns
+desc   Every table with more than 1 column can be made wider or narrower with the mouse, like the File Explorer of Windows. The widths stay in the browser of each visitor.
+url    https://uspartner.ca/guides:columns:start
