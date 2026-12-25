@@ -2,6 +2,8 @@
 
 **In short:** this plugin lets your visitors make any table column wider or narrower with the mouse, like in the Windows File Explorer. Long text wraps instead of running over the next column. Each visitor's widths are saved in their own browser.
 
+> **Made with the help of an AI assistant (Claude), then tested by us on our own servers.** Please look it over before you use it on an important server.
+
 Full guide with pictures: https://uspartner.ca/guides:columns:start
 
 ## What it does
